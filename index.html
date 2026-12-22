@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teun Schoof</title>
+<meta name="claude:search" content="Persoonlijke website van Teun Schoof, Social Media Producer en maker van apps. Eén donkere pagina met een grote naam, een schuivende rij foto's, twee apps in de maak en knoppen voor contact. Ook te vinden als portfolio of homepage.">
+<meta name="description" content="Teun Schoof is Social Media Producer en bouwt eigen apps.">
+<style>
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#000;--soft:#a1a1a6;--gut:max(20px,4vw)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#f5f5f7;font:17px/1.47 -apple-system,BlinkMacSystemFont,Inter,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,p,ul{margin:0;padding:0}ul{list-style:none}a{color:inherit}
+h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+header{overflow:hidden;padding-top:clamp(48px,9svh,110px)}
+h1{font-size:clamp(50px,8.6vw,128px);letter-spacing:-.045em;line-height:1;margin-left:-.03em;overflow:hidden;padding:.05em .06em .12em 0}
+.say{padding-inline:var(--gut)}
+h1 span{display:inline-block;animation:up .9s cubic-bezier(.2,.8,.2,1) both}h1 span+span{animation-delay:.12s}
+.say p{font-size:clamp(20px,1.9vw,28px);letter-spacing:-.012em;font-weight:500;line-height:1.3;text-wrap:balance;color:var(--soft);animation:in 1s .4s both}
+@keyframes up{from{transform:translateY(110%)}}@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.strip{padding-block:clamp(32px,5svh,52px);animation:in 1s .55s both}
+.row{display:flex;gap:16px;width:max-content;padding-left:var(--gut);animation:go 80s linear infinite}
+.row li{height:clamp(240px,38svh,340px);aspect-ratio:3/4;border-radius:18px;overflow:hidden;background:#1d1d1f;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .5s}
+.row img{display:block;width:100%;height:100%;object-fit:cover}
+.row:hover li{opacity:.55}.row li:hover{opacity:1;transform:scale(1.1);position:relative;z-index:1}
+@keyframes go{to{transform:translateX(calc((100% - var(--gut) + 16px)/-4))}}
+main{padding:0 var(--gut) clamp(40px,6vw,80px)}
+section{padding-top:clamp(36px,4.5vw,64px)}
+h2{font-size:clamp(30px,3.4vw,48px);letter-spacing:-.03em;margin-bottom:.6em}
+.apps{display:grid;gap:16px}
+.app{position:relative;overflow:hidden;background:#1d1d1f;border-radius:24px;padding:clamp(22px,2.2vw,32px);min-height:clamp(200px,21vw,300px);display:flex;flex-direction:column;justify-content:space-between;transition:background .5s}
+.app img{height:34px;width:auto;align-self:flex-start}
+.app .big{position:absolute;right:-8%;bottom:-22%;height:115%;opacity:.045;transition:opacity .5s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.app h3{font-size:30px;letter-spacing:-.025em;margin-bottom:4px;}
+.app p{color:var(--soft)}
+.app:hover{background:#28282b}.app:hover .big{opacity:.09;transform:scale(1.06)}
+.btns{display:grid;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;background:#1d1d1f;border-radius:99px;text-decoration:none;font-weight:600;transition:background .25s,color .25s}.btn:hover{background:#fff;color:var(--bg)}
+@media(min-width:620px){.btns{grid-template-columns:repeat(4,1fr)}.apps{grid-template-columns:1fr 1fr}}
+footer{display:flex;justify-content:space-between;gap:24px;margin-inline:var(--gut);padding-block:14px 18px;border-top:1px solid #333336;font-size:14px;color:var(--soft)}
+footer>*{padding-block:8px}footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.strip{overflow-x:auto}}
+</style>
+</head>
+<body>
+<header id="top">
+<div class="say"><h1><span>Teun</span> <span>Schoof</span></h1><p>Social Media Producer en maker van apps</p></div>
+<div class="strip"><ul class="row" id="row">
+<li><img src="fotos/bergen.jpg" alt="Teun op een rots met bergen op de achtergrond" width="660" height="880"></li>
+<li><img src="fotos/uitzicht.jpg" alt="Teun maakt een foto van een meer bij zonsondergang" width="660" height="880"></li>
+<li><img src="fotos/strand.jpg" alt="Teun op een strand met hoge rotsen in zee" width="660" height="880"></li>
+<li><img src="fotos/stadion.jpg" alt="Teun op het veld van een leeg stadion" width="660" height="880"></li>
+<li><img src="fotos/bergmeer.jpg" alt="Teun zit op een rots aan een bergmeer" width="660" height="880"></li>
+<li><img src="fotos/waterval.jpg" alt="Teun aan de voet van een hoge waterval" width="660" height="880"></li>
+<li><img src="fotos/aan-het-werk.jpg" alt="Teun aan het werk langs het veld" width="660" height="880"></li>
+</ul></div>
+</header>
+<main>
+<section id="apps"><h2>Apps</h2><div class="apps">
+<article class="app"><img src="logos/gowy.png" alt=""><img class="big" src="logos/gowy.png" alt=""><div><h3>Gowy</h3><p>Nog in de maak</p></div></article>
+<article class="app"><img src="logos/cheapy.png" alt=""><img class="big" src="logos/cheapy.png" alt=""><div><h3>Cheapy</h3><p>Nog in de maak</p></div></article></div></section>
+<section id="contact"><h2>Contact</h2><div class="btns"><a class="btn" href="mailto:teunschoof@gmail.com">E-mail</a><a class="btn" href="https://www.instagram.com/teunschoof/">Instagram</a><a class="btn" href="https://x.com/teunschoof">X</a><a class="btn" href="https://www.twitch.tv/teun">Twitch</a></div></section>
+</main>
+<footer><span>© 2026 Teun Schoof</span><a href="#top">Naar boven</a></footer>
+<script>{
+const row=document.getElementById('row'),set=[...row.children];
+// drie kopieën erbij, zodat de rij op elk scherm doorloopt
+for(let i=0;i<3;i++)for(const li of set){const c=li.cloneNode(true);c.setAttribute('aria-hidden','true');row.append(c)}
+// de rij remt zacht af bij de muis en komt daarna weer op gang
+const anim=row.getAnimations?.()[0];
+if(anim){let rate=1,goal=1,busy=false;
+const step=()=>{rate+=(goal-rate)*.12;if(Math.abs(goal-rate)<.01)rate=goal;anim.playbackRate=rate;if(rate===goal)busy=false;else requestAnimationFrame(step)};
+const to=g=>{goal=g;if(!busy){busy=true;requestAnimationFrame(step)}};
+row.addEventListener('pointerenter',()=>to(0));row.addEventListener('pointerleave',()=>to(1));row.addEventListener('pointercancel',()=>to(1))}
+}</script>
+</body>
+</html>
