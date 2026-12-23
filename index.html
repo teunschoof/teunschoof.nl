@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Teun Schoof</title>
-<meta name="claude:search" content="Persoonlijke website van Teun Schoof, Social Media Producer en maker van apps. Eén donkere pagina met een grote naam, een schuivende rij foto's, twee apps in de maak en knoppen voor contact. Ook te vinden als portfolio of homepage.">
-<meta name="description" content="Teun Schoof is Social Media Producer en bouwt eigen apps.">
+<meta name="claude:search" content="Persoonlijke website van Teun Schoof, Social Media Producer en maker van apps. Eén donkergrijze pagina met een grote naam, een schuivende rij foto's, twee apps met korte uitleg en knoppen voor contact. Ook te vinden als portfolio of homepage.">
+<meta name="description" content="Teun Schoof is Social Media Producer en maker van de iPhone-apps Gowy en Cheapy, onder de bedrijfsnaam iTeun.">
 <style>
 @font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:dark;--bg:#000;--soft:#a1a1a6;--gut:max(20px,4vw)}
+:root{color-scheme:dark;--bg:#1e1e20;--card:#2b2b2e;--line:#434348;--text:#f5f5f7;--soft:#b2b2b8;--gut:max(20px,4vw)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:#f5f5f7;font:17px/1.47 -apple-system,BlinkMacSystemFont,Inter,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.47 -apple-system,BlinkMacSystemFont,Inter,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,p,ul{margin:0;padding:0}ul{list-style:none}a{color:inherit}
 h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
 :focus-visible{outline:2px solid currentColor;outline-offset:4px}
@@ -23,7 +23,7 @@ h1 span{display:inline-block;animation:up .9s cubic-bezier(.2,.8,.2,1) both}h1 s
 @keyframes up{from{transform:translateY(110%)}}@keyframes in{from{opacity:0;transform:translateY(12px)}}
 .strip{padding-block:clamp(32px,5svh,52px);animation:in 1s .55s both}
 .row{display:flex;gap:16px;width:max-content;padding-left:var(--gut);animation:go 80s linear infinite}
-.row li{height:clamp(240px,38svh,340px);aspect-ratio:3/4;border-radius:18px;overflow:hidden;background:#1d1d1f;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .5s}
+.row li{height:clamp(240px,38svh,340px);aspect-ratio:3/4;border-radius:18px;overflow:hidden;background:var(--card);transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .5s}
 .row img{display:block;width:100%;height:100%;object-fit:cover}
 .row:hover li{opacity:.55}.row li:hover{opacity:1;transform:scale(1.1);position:relative;z-index:1}
 @keyframes go{to{transform:translateX(calc((100% - var(--gut) + 16px)/-4))}}
@@ -31,17 +31,29 @@ main{padding:0 var(--gut) clamp(40px,6vw,80px)}
 section{padding-top:clamp(36px,4.5vw,64px)}
 h2{font-size:clamp(30px,3.4vw,48px);letter-spacing:-.03em;margin-bottom:.6em}
 .apps{display:grid;gap:16px}
-.app{position:relative;overflow:hidden;background:#1d1d1f;border-radius:24px;padding:clamp(22px,2.2vw,32px);min-height:clamp(200px,21vw,300px);display:flex;flex-direction:column;justify-content:space-between;transition:background .5s}
+.app{position:relative;overflow:hidden;background:var(--card);border-radius:24px;padding:clamp(22px,2.2vw,32px);display:flex;flex-direction:column}
 .app img{height:34px;width:auto;align-self:flex-start}
-.app .big{position:absolute;right:-8%;bottom:-22%;height:115%;opacity:.045;transition:opacity .5s,transform .9s cubic-bezier(.2,.8,.2,1)}
 .app h3{font-size:30px;letter-spacing:-.025em;margin-bottom:4px;}
-.app p{color:var(--soft)}
-.app:hover{background:#28282b}.app:hover .big{opacity:.09;transform:scale(1.06)}
+.app p{color:var(--soft);max-width:46ch;text-wrap:pretty}
+.app>div:first-of-type{margin-top:24px}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.6vw,24px);width:100%;max-width:440px;margin:clamp(24px,2.6vw,36px) auto 0}
+.app .phones img{width:100%;height:auto;border-radius:13%/6%;box-shadow:0 0 0 1px var(--line)}
+.app .st{font-size:14px;margin-bottom:6px}
+.app a{display:inline-block;margin-top:10px;padding-block:6px;font-weight:600;text-decoration:none}.app a::after{content:" \203A"}
+.app a:hover{text-decoration:underline;text-underline-offset:4px}
+.intro{color:var(--soft);font-size:19px;margin:-.6em 0 1.4em}
 .btns{display:grid;gap:10px}
-.btn{display:flex;align-items:center;justify-content:center;min-height:52px;background:#1d1d1f;border-radius:99px;text-decoration:none;font-weight:600;transition:background .25s,color .25s}.btn:hover{background:#fff;color:var(--bg)}
-@media(min-width:620px){.btns{grid-template-columns:repeat(4,1fr)}.apps{grid-template-columns:1fr 1fr}}
-footer{display:flex;justify-content:space-between;gap:24px;margin-inline:var(--gut);padding-block:14px 18px;border-top:1px solid #333336;font-size:14px;color:var(--soft)}
-footer>*{padding-block:8px}footer a{text-decoration:none}footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;background:var(--card);border-radius:99px;text-decoration:none;font-weight:600;transition:background .25s,color .25s}.btn:hover{background:var(--text);color:var(--bg)}
+@media(min-width:620px){footer span span::before{content:"· "}.btns{grid-template-columns:repeat(4,1fr)}.apps{grid-template-columns:1fr 1fr}}
+footer{display:flex;justify-content:space-between;gap:24px;margin-inline:var(--gut);padding-block:14px 18px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+footer>*{padding-block:8px}footer span span,footer a{white-space:nowrap;flex:none;display:inline-block}footer a{text-decoration:none}footer a:hover{color:var(--text);text-decoration:underline;text-underline-offset:4px}
+/* onderdelen komen in beeld bij het scrollen; zonder script is alles gewoon zichtbaar */
+.phones img{transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .7s}
+.wacht{opacity:0;transform:translateY(44px)}
+.toon{transition:opacity .8s,transform 1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--n,0)*90ms)}
+.phones.wacht{opacity:1;transform:none}.phones.wacht img{opacity:0;transform:translateY(90px) rotate(-7deg)}.phones.wacht img+img{transform:translateY(130px) rotate(7deg)}
+.phones.toon img{transition-delay:calc(var(--n,0)*90ms)}.phones.toon img+img{transition-delay:calc(var(--n,0)*90ms + 130ms)}
+@media(hover:hover){.app:hover .phones.klaar img{transform:translateX(-5px) rotate(-2.5deg) scale(1.02)}.app:hover .phones.klaar img+img{transform:translateX(5px) rotate(2.5deg) scale(1.02)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.strip{overflow-x:auto}}
 </style>
 </head>
@@ -59,12 +71,12 @@ footer>*{padding-block:8px}footer a{text-decoration:none}footer a:hover{color:#f
 </ul></div>
 </header>
 <main>
-<section id="apps"><h2>Apps</h2><div class="apps">
-<article class="app"><img src="logos/gowy.png" alt=""><img class="big" src="logos/gowy.png" alt=""><div><h3>Gowy</h3><p>Nog in de maak</p></div></article>
-<article class="app"><img src="logos/cheapy.png" alt=""><img class="big" src="logos/cheapy.png" alt=""><div><h3>Cheapy</h3><p>Nog in de maak</p></div></article></div></section>
+<section id="apps"><h2>Apps</h2><p class="intro">Met mijn bedrijf iTeun maak ik twee apps voor de iPhone.</p><div class="apps">
+<article class="app"><img src="logos/gowy.png" alt=""><div><p class="st">In ontwikkeling</p><h3>Gowy</h3><p>Kies samen met vrienden een reis die past bij ieders agenda en budget.</p><a href="https://getgowy.app">getgowy.app</a></div><div class="phones"><img src="schermen/gowy-ontdek.jpg" alt="Gowy toont Wenen als bestemming, met knoppen om te kiezen" width="560" height="1216" loading="lazy"><img src="schermen/gowy-voorstellen.jpg" alt="Gowy doet drie voorstellen voor een wintersport met vrienden" width="560" height="1216" loading="lazy"></div></article>
+<article class="app"><img src="logos/cheapy.png" alt=""><div><p class="st">In de testfase</p><h3>Cheapy</h3><p>Volg de prijzen van elektronica bij bekende webwinkels en krijg een melding als een prijs daalt.</p><a href="https://getcheapy.app">getcheapy.app</a></div><div class="phones"><img src="schermen/cheapy-lijst.jpg" alt="Cheapy volgt de prijs van een iPhone en meldt elke prijsdaling" width="560" height="1216" loading="lazy"><img src="schermen/cheapy-ontdek.jpg" alt="Cheapy toont de categorieën, van smartphones tot spelcomputers" width="560" height="1216" loading="lazy"></div></article></div></section>
 <section id="contact"><h2>Contact</h2><div class="btns"><a class="btn" href="mailto:teunschoof@gmail.com">E-mail</a><a class="btn" href="https://www.instagram.com/teunschoof/">Instagram</a><a class="btn" href="https://x.com/teunschoof">X</a><a class="btn" href="https://www.twitch.tv/teun">Twitch</a></div></section>
 </main>
-<footer><span>© 2026 Teun Schoof</span><a href="#top">Naar boven</a></footer>
+<footer><span>© 2026 Teun Schoof <span>iTeun, KVK 82744807</span></span><a href="#top">Naar boven</a></footer>
 <script>{
 const row=document.getElementById('row'),set=[...row.children];
 // drie kopieën erbij, zodat de rij op elk scherm doorloopt
@@ -75,6 +87,18 @@ if(anim){let rate=1,goal=1,busy=false;
 const step=()=>{rate+=(goal-rate)*.12;if(Math.abs(goal-rate)<.01)rate=goal;anim.playbackRate=rate;if(rate===goal)busy=false;else requestAnimationFrame(step)};
 const to=g=>{goal=g;if(!busy){busy=true;requestAnimationFrame(step)}};
 row.addEventListener('pointerenter',()=>to(0));row.addEventListener('pointerleave',()=>to(1));row.addEventListener('pointercancel',()=>to(1))}
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+// koppen, apps en knoppen schuiven één keer in beeld
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const t=e.target;io.unobserve(t);t.classList.add('toon');t.classList.remove('wacht');
+setTimeout(()=>{t.classList.remove('toon');t.classList.add('klaar')},1800)}},{rootMargin:'0px 0px -8% 0px'});
+for(const g of ['main h2,.intro','.app','.phones','.btn'])document.querySelectorAll(g).forEach((t,i)=>{t.style.setProperty('--n',g[0]==='.'?i:0);t.classList.add('wacht');io.observe(t)});
+// de naam wijkt langzaam terug en de telefoons bewegen elk op een eigen tempo mee
+const say=document.querySelector('.say'),phones=[...document.querySelectorAll('.phones')];let wait=false;
+const move=()=>{wait=false;const y=Math.max(0,scrollY),h=innerHeight,k=Math.min(1,y/420);
+say.style.translate=`0 ${k*70}px`;say.style.opacity=1-k*.85;
+for(const p of phones){const b=p.getBoundingClientRect();if(b.bottom<-80||b.top>h+80)continue;
+const d=Math.max(-1,Math.min(1,(b.top+b.height/2-h/2)/h));p.children[0].style.translate=`0 ${d*-14}px`;p.children[1].style.translate=`0 ${d*18}px`}};
+addEventListener('scroll',()=>{if(!wait){wait=true;requestAnimationFrame(move)}},{passive:true});addEventListener('resize',move);move()}
 }</script>
 </body>
 </html>
